@@ -1,0 +1,197 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilo geral */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Cabeçalho */
+header {
+  color: #e40e27;
+  text-align: center;
+  padding: 40px 20px;
+  position: relative;
+  background-image: url(./assets/ggb.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  
+}
+
+.imagem-header {
+  width: 400px;
+  height: 30px;
+
+}
+
+.img-paragrafo {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-top: 34px;
+
+}
+
+.foto {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  height: 300px;
+  width: auto;
+
+}
+
+header h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+  
+}
+
+header p {
+  font-size: 1.6em;
+  color: #e40e27;
+}
+
+/* Pseudo-elemento decorativo no header */
+header::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 5px;
+  background: #fff;
+  border-radius: 5px;
+}
+
+/* Navegação */
+nav {
+  background: #021022;
+  padding: 15px;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+}
+
+nav li {
+  display: inline;
+  margin: 0 15px;
+}
+
+nav a {
+  color: rgb(217, 19, 19);
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #90e0ef;
+}
+
+/* Seções */
+section {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+h2 {
+  color: #0077b6;
+  margin-bottom: 20px;
+  position: relative;
+  align-items: center;
+  /* Centraliza verticalmente */
+  gap: 20px;
+  /* Adiciona espaço entre imagem e texto */
+}
+
+/* Pseudo-elemento decorativo nos títulos */
+h2::before {
+  content: "★";
+  color: #0077b6;
+  position: absolute;
+  left: -30px;
+  font-size: 1.2em;
+}
+
+/* Projetos */
+article {
+  background: white;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+article:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+article a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #0077b6;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+article a:hover {
+  color: #023e8a;
+}
+
+/* Contato */
+#contato ul {
+  list-style: none;
+  padding: 0;
+}
+
+#contato li {
+  display: inline-block;
+  margin: 0 10px;
+}
+
+#contato a {
+  color: #0077b6;
+  text-decoration: none;
+  font-weight: bold;
+  position: relative;
+}
+
+#contato a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background: #0077b6;
+  left: 0;
+  bottom: -5px;
+  transition: width 0.3s ease;
+}
+
+#contato a:hover::after {
+  width: 100%;
+}
+
+/* Rodapé */
+footer {
+  background: #0077b6;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+}
