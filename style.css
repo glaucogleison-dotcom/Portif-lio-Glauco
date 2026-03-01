@@ -23,6 +23,8 @@ header {
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
+
+
   
 }
 
@@ -37,6 +39,7 @@ header {
   align-items: center;
   gap: 40px;
   margin-top: 34px;
+  color: rgb(51, 94, 7);
 
 }
 
@@ -106,6 +109,69 @@ section {
   max-width: 1000px;
   margin: auto;
 }
+
+/* Seção de contato */
+#contato {
+  background: #f9f9f9;
+  padding: 40px;
+  border-radius: 10px;
+  max-width: 600px;
+  margin: 20px auto;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+#contato h2 {
+  text-align: center;
+  color: #0077b6;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+
+input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efeito ao focar no campo */
+input:focus {
+  border-color: #0077b6;
+  box-shadow: 0 0 5px rgba(0,119,182,0.5);
+  outline: none;
+}
+
+/* Botão */
+button {
+  background: #0077b6;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: background 0.3s ease, transform 0.2s ease;
+
+}
+
+
+
+
+button:hover {
+  background: #023e8a;
+  transform: scale(1.05);
+}
+
 
 h2 {
   color: #0077b6;
